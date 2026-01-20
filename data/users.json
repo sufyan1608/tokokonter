@@ -1,0 +1,21 @@
+[{
+        "username": "fedfed",
+        "password": "fedfedgtg",
+        "role": "owner"
+    },
+    {
+        "username": "fedly",
+        "password": "fedlygtg",
+        "role": "staff"
+    },
+    {
+        "username": "user",
+        "password": "user123",
+        "role": "customer"
+    },
+    {
+    "username": "kasir1",
+    "password": "123",
+    "role": "kasir"
+  }
+]
